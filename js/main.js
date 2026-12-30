@@ -10,22 +10,21 @@ function setTheme(theme) {
   }
 
   html.setAttribute("data-bs-theme", theme);
-  themeButton.setAttribute("aria-pressed", theme === "dark");
+  if (themeButton) {
+    themeButton.setAttribute("aria-pressed", theme === "dark");
+  }
 }
 
 // Use the saved theme, or dark for the first visit
 setTheme(localStorage.getItem("theme") || "dark");
 
-themeButton.addEventListener("click", function () {
-  var theme = "dark";
-
-  if (html.classList.contains("dark")) {
-    theme = "light";
-  }
-
-  setTheme(theme);
-  localStorage.setItem("theme", theme);
-});
+if (themeButton) {
+  themeButton.addEventListener("click", function () {
+    var theme = html.classList.contains("dark") ? "light" : "dark";
+    setTheme(theme);
+    localStorage.setItem("theme", theme);
+  });
+}
 /* end Dark and light mode */
 
 
@@ -35,10 +34,12 @@ var navLinks = document.querySelectorAll(".nav-links a");
 
 function handleScroll() {
   // Show the button after scrolling down
-  if (window.scrollY >= 400) {
-    topButton.classList.add("show");
-  } else {
-    topButton.classList.remove("show");
+  if (topButton) {
+    if (window.scrollY >= 400) {
+      topButton.classList.add("show");
+    } else {
+      topButton.classList.remove("show");
+    }
   }
 
   // Find the section that is on the screen now
@@ -46,7 +47,10 @@ function handleScroll() {
 
   for (var i = 0; i < navLinks.length; i++) {
     var id = navLinks[i].getAttribute("href");
+    if (!id || id.charAt(0) !== "#") continue;
+
     var section = document.querySelector(id);
+    if (!section) continue;
 
     if (section.getBoundingClientRect().top <= 150) {
       currentId = id;
@@ -66,9 +70,11 @@ function handleScroll() {
 window.addEventListener("scroll", handleScroll);
 handleScroll();
 
-topButton.addEventListener("click", function () {
-  window.scrollTo({ top: 0, behavior: "smooth" });
-});
+if (topButton) {
+  topButton.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
 /* end Scroll to top and active link */
 
 
@@ -110,6 +116,7 @@ var settingsButton = document.getElementById("settings-toggle");
 var closeButton = document.getElementById("close-settings");
 
 function openSidebar() {
+  if (!sidebar || !settingsButton) return;
   sidebar.classList.add("open");
   settingsButton.classList.add("open");
   sidebar.setAttribute("aria-hidden", "false");
@@ -117,24 +124,30 @@ function openSidebar() {
 }
 
 function closeSidebar() {
+  if (!sidebar || !settingsButton) return;
   sidebar.classList.remove("open");
   settingsButton.classList.remove("open");
   sidebar.setAttribute("aria-hidden", "true");
   settingsButton.setAttribute("aria-expanded", "false");
 }
 
-settingsButton.addEventListener("click", function () {
-  if (sidebar.classList.contains("open")) {
-    closeSidebar();
-  } else {
-    openSidebar();
-  }
-});
+if (settingsButton) {
+  settingsButton.addEventListener("click", function () {
+    if (sidebar && sidebar.classList.contains("open")) {
+      closeSidebar();
+    } else {
+      openSidebar();
+    }
+  });
+}
 
-closeButton.addEventListener("click", closeSidebar);
+if (closeButton) {
+  closeButton.addEventListener("click", closeSidebar);
+}
 
 // Close the sidebar when clicking outside it
 document.addEventListener("click", function (event) {
+  if (!sidebar || !settingsButton) return;
   if (!sidebar.contains(event.target) && !settingsButton.contains(event.target)) {
     closeSidebar();
   }
@@ -151,7 +164,7 @@ var fontNames = {
 };
 
 function setFont(font) {
-  html.style.setProperty("--font", fontNames[font] + ", sans-serif");
+  html.style.setProperty("--font", (fontNames[font] || "Tajawal") + ", sans-serif");
 
   fontButtons.forEach(function (button) {
     if (button.getAttribute("data-font") === font) {
@@ -167,7 +180,6 @@ function setFont(font) {
 fontButtons.forEach(function (button) {
   button.addEventListener("click", function () {
     var font = button.getAttribute("data-font");
-
     setFont(font);
     localStorage.setItem("font", font);
   });
@@ -193,10 +205,12 @@ var colors = [
 var colorsGrid = document.getElementById("theme-colors-grid");
 
 function setColor(index) {
-  html.style.setProperty("--primary", colors[index][0]);
-  html.style.setProperty("--secondary", colors[index][1]);
-  html.style.setProperty("--accent", colors[index][2]);
+  var palette = colors[index] || colors[0];
+  html.style.setProperty("--primary", palette[0]);
+  html.style.setProperty("--secondary", palette[1]);
+  html.style.setProperty("--accent", palette[2]);
 
+  if (!colorsGrid) return;
   var colorButtons = colorsGrid.children;
 
   for (var i = 0; i < colorButtons.length; i++) {
@@ -209,108 +223,125 @@ function setColor(index) {
 }
 
 // Create a circle button for every color
-colors.forEach(function (color, index) {
-  var button = document.createElement("button");
+if (colorsGrid) {
+  colors.forEach(function (color, index) {
+    var button = document.createElement("button");
 
-  button.type = "button";
-  button.className = "color-option rounded-circle";
-  button.style.background = "linear-gradient(135deg, " + color[0] + ", " + color[1] + ")";
-  button.setAttribute("aria-label", "لون " + (index + 1));
+    button.type = "button";
+    button.className = "color-option rounded-circle";
+    button.style.background = "linear-gradient(135deg, " + color[0] + ", " + color[1] + ")";
+    button.setAttribute("aria-label", "لون " + (index + 1));
 
-  button.addEventListener("click", function () {
-    setColor(index);
-    localStorage.setItem("color", index);
+    button.addEventListener("click", function () {
+      setColor(index);
+      localStorage.setItem("color", index);
+    });
+
+    colorsGrid.appendChild(button);
   });
-
-  colorsGrid.appendChild(button);
-});
+}
 
 setColor(Number(localStorage.getItem("color")) || 0);
 
 // Reset font and color
-document.getElementById("reset-settings").addEventListener("click", function () {
-  localStorage.removeItem("font");
-  localStorage.removeItem("color");
+var resetButton = document.getElementById("reset-settings");
+if (resetButton) {
+  resetButton.addEventListener("click", function () {
+    localStorage.removeItem("font");
+    localStorage.removeItem("color");
 
-  setFont("tajawal");
-  setColor(0);
-});
+    setFont("tajawal");
+    setColor(0);
+  });
+}
 /* end Colors */
 
 
-/* start Testimonials slider */
-var carousel = document.getElementById("testimonials-carousel");
-var cards = document.querySelectorAll(".testimonial-card");
-var dotsBox = document.getElementById("carousel-dots");
-var currentIndex = 0;
+/* start Testimonials slider (Pure CSS Flexbox + JS) */
+(function () {
+  var slider = document.querySelector("#testimonials .slider");
+  var carousel = document.getElementById("testimonials-carousel");
+  var cards = carousel ? Array.from(carousel.querySelectorAll(".testimonial-card")) : [];
+  var dotsBox = document.getElementById("carousel-dots");
+  var nextBtn = document.getElementById("next-testimonial");
+  var prevBtn = document.getElementById("prev-testimonial");
 
-// Last position the slider can move to
-function getMaxIndex() {
-  var cardsOnScreen = Math.round(carousel.offsetWidth / cards[0].offsetWidth);
+  if (!slider || !carousel || !cards.length || !dotsBox) return;
 
-  return cards.length - cardsOnScreen;
-}
+  var currentIndex = 0;
 
-function showSlide(index) {
-  var max = getMaxIndex();
-
-  if (index > max) {
-    index = 0;
+  function getPerView() {
+    var value = parseInt(getComputedStyle(slider).getPropertyValue("--per-view"), 10);
+    return Number.isNaN(value) || value < 1 ? 1 : value;
   }
 
-  if (index < 0) {
-    index = max;
+  function getGap() {
+    var value = parseFloat(getComputedStyle(slider).getPropertyValue("--gap"));
+    return Number.isNaN(value) ? 0 : value;
   }
 
-  currentIndex = index;
-  carousel.style.transform = "translateX(" + index * cards[0].offsetWidth + "px)";
+  function getMaxIndex() {
+    return Math.max(0, cards.length - getPerView());
+  }
 
-  var dots = dotsBox.children;
+  function showSlide(index) {
+    var max = getMaxIndex();
+    if (index > max) index = 0;
+    if (index < 0) index = max;
 
-  for (var i = 0; i < dots.length; i++) {
-    if (i === index) {
-      dots[i].classList.add("active");
-    } else {
-      dots[i].classList.remove("active");
+    currentIndex = index;
+
+    var cardWidth = cards[0].getBoundingClientRect().width;
+    var step = cardWidth + getGap();
+    var isRtl = getComputedStyle(document.documentElement).direction === "rtl";
+    var shift = currentIndex * step;
+
+    carousel.style.transform = "translateX(" + (isRtl ? shift : -shift) + "px)";
+
+    Array.from(dotsBox.children).forEach(function (dot, i) {
+      dot.classList.toggle("active", i === currentIndex);
+    });
+  }
+
+  function createDots() {
+    var max = getMaxIndex();
+    if (currentIndex > max) currentIndex = max;
+
+    dotsBox.innerHTML = "";
+    for (var i = 0; i <= max; i++) {
+      var dot = document.createElement("button");
+      dot.type = "button";
+      dot.className = "carousel-dot" + (i === currentIndex ? " active" : "");
+      dot.setAttribute("aria-label", "التوصية " + (i + 1));
+
+      (function (idx) {
+        dot.addEventListener("click", function () {
+          showSlide(idx);
+        });
+      })(i);
+
+      dotsBox.appendChild(dot);
     }
-  }
-}
 
-function createDot(index) {
-  var dot = document.createElement("button");
-
-  dot.type = "button";
-  dot.className = "carousel-dot p-0 border-0 rounded-circle";
-  dot.setAttribute("aria-label", "التوصية " + (index + 1));
-
-  dot.addEventListener("click", function () {
-    showSlide(index);
-  });
-
-  dotsBox.appendChild(dot);
-}
-
-function createDots() {
-  dotsBox.innerHTML = "";
-
-  for (var i = 0; i <= getMaxIndex(); i++) {
-    createDot(i);
+    showSlide(currentIndex);
   }
 
-  showSlide(Math.min(currentIndex, getMaxIndex()));
-}
+  if (nextBtn) {
+    nextBtn.addEventListener("click", function () {
+      showSlide(currentIndex + 1);
+    });
+  }
 
-document.getElementById("next-testimonial").addEventListener("click", function () {
-  showSlide(currentIndex + 1);
-});
+  if (prevBtn) {
+    prevBtn.addEventListener("click", function () {
+      showSlide(currentIndex - 1);
+    });
+  }
 
-document.getElementById("prev-testimonial").addEventListener("click", function () {
-  showSlide(currentIndex - 1);
-});
-
-// Count the dots again when the screen size changes
-window.addEventListener("resize", createDots);
-createDots();
+  // Count the dots again when the screen size changes
+  window.addEventListener("resize", createDots);
+  createDots();
+})();
 /* end Testimonials slider */
 
 
@@ -344,9 +375,14 @@ selects.forEach(function (select) {
   options.forEach(function (option) {
     option.addEventListener("click", function () {
       // Show the choice and save its value
-      button.querySelector("span").textContent = option.textContent;
-      button.classList.add("selected");
-      input.value = option.getAttribute("data-value");
+      if (button) {
+        var label = button.querySelector("span");
+        if (label) label.textContent = option.textContent;
+        button.classList.add("selected");
+      }
+      if (input) {
+        input.value = option.getAttribute("data-value");
+      }
 
       options.forEach(function (item) {
         item.classList.remove("active");

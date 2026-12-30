@@ -32,6 +32,7 @@
 </head>
 
 <body>
+  <!-- Skip link for accessibility -->
   <a class="visually-hidden-focusable" href="#main-content">تخطي إلى المحتوى الرئيسي</a>
 
   <!-- start Navbar -->
@@ -461,7 +462,7 @@
     </section>
     <!-- end Experience -->
 
-    <!-- start Testimonials -->
+    <!-- start Testimonials (Pure CSS Flexbox slider + position arrows) -->
     <section id="testimonials" class="section bg-body-tertiary">
       <div class="container">
         <div class="text-center mb-5">
@@ -469,148 +470,149 @@
           <h2 id="testimonials-title" class="display-5 fw-bold">ماذا يقول <span class="gradient-text hero-gradient">العملاء</span></h2>
           <div class="title-line mx-auto"></div>
         </div>
-        <div class="slider px-md-5">
-          <div class="overflow-hidden">
-            <div id="testimonials-carousel" class="d-flex">
+        <div class="slider">
+          <div class="slider-viewport">
+            <div id="testimonials-carousel" class="slider-track">
 
               <!-- Card 1 -->
-              <div class="col-12 col-sm-6 col-lg-4 flex-shrink-0 testimonial-card">
-                <div class="box h-100">
-                  <div class="testimonial-user d-flex align-items-center gap-3 mb-4">
-                    <img class="avatar rounded-circle object-fit-cover" src="images/avatar/avatar-1.jpg" alt="صورة أحمد السعيد">
+              <article class="testimonial-card">
+                <div class="box">
+                  <div class="testimonial-user">
+                    <img class="avatar" src="images/avatar/avatar-1.jpg" alt="صورة أحمد السعيد">
                     <div>
-                      <h4 class="h5 fw-bold mb-1">أحمد السعيد</h4>
-                      <p class="text-body-secondary mb-0">مدير شركة التقنية الحديثة</p>
+                      <h4>أحمد السعيد</h4>
+                      <p>مدير شركة التقنية الحديثة</p>
                     </div>
                   </div>
-                  <div class="c-yellow mb-3 stars d-flex" role="img" aria-label="تقييم 5 من 5 نجوم">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
+                  <div class="stars" role="img" aria-label="تقييم 5 من 5 نجوم">
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
                   </div>
-                  <p class="mb-3 testimonial-text">"شغل مرتب وسريع، الموقع طلع زي ما كنت متخيله بالظبط ومظبوط على الموبايل."</p>
-                  <span class="badge text-bg-secondary">رأي تجريبي</span>
+                  <p class="testimonial-text">"شغل مرتب وسريع، الموقع طلع زي ما كنت متخيله بالظبط ومظبوط على الموبايل."</p>
+                  <span class="testimonial-badge">رأي تجريبي</span>
                 </div>
-              </div>
+              </article>
 
               <!-- Card 2 -->
-              <div class="col-12 col-sm-6 col-lg-4 flex-shrink-0 testimonial-card">
-                <div class="box h-100">
-                  <div class="testimonial-user d-flex align-items-center gap-3 mb-4">
-                    <img class="avatar rounded-circle object-fit-cover" src="images/avatar/avatar-2.jpg" alt="صورة سيف أسامة">
+              <article class="testimonial-card">
+                <div class="box">
+                  <div class="testimonial-user">
+                    <img class="avatar" src="images/avatar/avatar-2.jpg" alt="صورة سيف أسامة">
                     <div>
-                      <h4 class="h5 fw-bold mb-1">سيف أسامة</h4>
-                      <p class="text-body-secondary mb-0">ميديا باير</p>
+                      <h4>سيف أسامة</h4>
+                      <p>ميديا باير</p>
                     </div>
                   </div>
-                  <div class="c-yellow mb-3 stars d-flex" role="img" aria-label="تقييم 5 من 5 نجوم">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
+                  <div class="stars" role="img" aria-label="تقييم 5 من 5 نجوم">
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
                   </div>
-                  <p class="mb-3 testimonial-text">"التصميم شكله حلو والصفحة خفيفة، وكان بيرد على كل التعديلات من غير ما يزهق."</p>
-                  <span class="badge text-bg-secondary">رأي تجريبي</span>
+                  <p class="testimonial-text">"التصميم شكله حلو والصفحة خفيفة، وكان بيرد على كل التعديلات من غير ما يزهق."</p>
+                  <span class="testimonial-badge">رأي تجريبي</span>
                 </div>
-              </div>
+              </article>
 
               <!-- Card 3 -->
-              <div class="col-12 col-sm-6 col-lg-4 flex-shrink-0 testimonial-card">
-                <div class="box h-100">
-                  <div class="testimonial-user d-flex align-items-center gap-3 mb-4">
-                    <img class="avatar rounded-circle object-fit-cover" src="images/avatar/avatar-3.jpg" alt="صورة خالد صلاح">
+              <article class="testimonial-card">
+                <div class="box">
+                  <div class="testimonial-user">
+                    <img class="avatar" src="images/avatar/avatar-3.jpg" alt="صورة خالد صلاح">
                     <div>
-                      <h4 class="h5 fw-bold mb-1">خالد صلاح</h4>
-                      <p class="text-body-secondary mb-0">مدير تطوير الأعمال</p>
+                      <h4>خالد صلاح</h4>
+                      <p>مدير تطوير الأعمال</p>
                     </div>
                   </div>
-                  <div class="c-yellow mb-3 stars d-flex" role="img" aria-label="تقييم 5 من 5 نجوم">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
+                  <div class="stars" role="img" aria-label="تقييم 5 من 5 نجوم">
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
                   </div>
-                  <p class="mb-3 testimonial-text">"فهم المطلوب من أول مرة، وقسّم الشغل لمراحل فكنت متابع كل خطوة."</p>
-                  <span class="badge text-bg-secondary">رأي تجريبي</span>
+                  <p class="testimonial-text">"فهم المطلوب من أول مرة، وقسّم الشغل لمراحل فكنت متابع كل خطوة."</p>
+                  <span class="testimonial-badge">رأي تجريبي</span>
                 </div>
-              </div>
+              </article>
 
               <!-- Card 4 -->
-              <div class="col-12 col-sm-6 col-lg-4 flex-shrink-0 testimonial-card">
-                <div class="box h-100">
-                  <div class="testimonial-user d-flex align-items-center gap-3 mb-4">
-                    <img class="avatar rounded-circle object-fit-cover" src="images/avatar/avatar-4.jpg" alt="صورة أحمد الرفاعي">
+              <article class="testimonial-card">
+                <div class="box">
+                  <div class="testimonial-user">
+                    <img class="avatar" src="images/avatar/avatar-4.jpg" alt="صورة أحمد الرفاعي">
                     <div>
-                      <h4 class="h5 fw-bold mb-1">أحمد الرفاعي</h4>
-                      <p class="text-body-secondary mb-0">جرافيك ديزاينر</p>
+                      <h4>أحمد الرفاعي</h4>
+                      <p>جرافيك ديزاينر</p>
                     </div>
                   </div>
-                  <div class="c-yellow mb-3 stars d-flex" role="img" aria-label="تقييم 5 من 5 نجوم">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
+                  <div class="stars" role="img" aria-label="تقييم 5 من 5 نجوم">
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
                   </div>
-                  <p class="mb-3 testimonial-text">"اهتم بالتفاصيل الصغيرة، الألوان والمسافات طلعت مظبوطة جداً."</p>
-                  <span class="badge text-bg-secondary">رأي تجريبي</span>
+                  <p class="testimonial-text">"اهتم بالتفاصيل الصغيرة، الألوان والمسافات طلعت مظبوطة جداً."</p>
+                  <span class="testimonial-badge">رأي تجريبي</span>
                 </div>
-              </div>
+              </article>
 
               <!-- Card 5 -->
-              <div class="col-12 col-sm-6 col-lg-4 flex-shrink-0 testimonial-card">
-                <div class="box h-100">
-                  <div class="testimonial-user d-flex align-items-center gap-3 mb-4">
-                    <img class="avatar rounded-circle object-fit-cover" src="images/avatar/avatar-5.jpg" alt="صورة عمر عادل">
+              <article class="testimonial-card">
+                <div class="box">
+                  <div class="testimonial-user">
+                    <img class="avatar" src="images/avatar/avatar-5.jpg" alt="صورة عمر عادل">
                     <div>
-                      <h4 class="h5 fw-bold mb-1">عمر عادل</h4>
-                      <p class="text-body-secondary mb-0">مؤسس شركة ناشئة</p>
+                      <h4>عمر عادل</h4>
+                      <p>مؤسس شركة ناشئة</p>
                     </div>
                   </div>
-                  <div class="c-yellow mb-3 stars d-flex" role="img" aria-label="تقييم 5 من 5 نجوم">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
+                  <div class="stars" role="img" aria-label="تقييم 5 من 5 نجوم">
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
                   </div>
-                  <p class="mb-3 testimonial-text">"التزم بالميعاد وسلّم موقع واضح وسهل الاستخدام، تجربة كويسة."</p>
-                  <span class="badge text-bg-secondary">رأي تجريبي</span>
+                  <p class="testimonial-text">"التزم بالميعاد وسلّم موقع واضح وسهل الاستخدام، تجربة كويسة."</p>
+                  <span class="testimonial-badge">رأي تجريبي</span>
                 </div>
-              </div>
+              </article>
 
               <!-- Card 6 -->
-              <div class="col-12 col-sm-6 col-lg-4 flex-shrink-0 testimonial-card">
-                <div class="box h-100">
-                  <div class="testimonial-user d-flex align-items-center gap-3 mb-4">
-                    <img class="avatar rounded-circle object-fit-cover" src="images/avatar/avatar-6.jpg" alt="صورة كريم ياسر">
+              <article class="testimonial-card">
+                <div class="box">
+                  <div class="testimonial-user">
+                    <img class="avatar" src="images/avatar/avatar-6.jpg" alt="صورة كريم ياسر">
                     <div>
-                      <h4 class="h5 fw-bold mb-1">كريم ياسر</h4>
-                      <p class="text-body-secondary mb-0">دكتور صيدلي</p>
+                      <h4>كريم ياسر</h4>
+                      <p>دكتور صيدلي</p>
                     </div>
                   </div>
-                  <div class="c-yellow mb-3 stars d-flex" role="img" aria-label="تقييم 5 من 5 نجوم">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
+                  <div class="stars" role="img" aria-label="تقييم 5 من 5 نجوم">
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
                   </div>
-                  <p class="mb-3 testimonial-text">"الكود مترتب والموقع شغال على كل الشاشات، هتعامل معاه تاني."</p>
-                  <span class="badge text-bg-secondary">رأي تجريبي</span>
+                  <p class="testimonial-text">"الكود مترتب والموقع شغال على كل الشاشات، هتعامل معاه تاني."</p>
+                  <span class="testimonial-badge">رأي تجريبي</span>
                 </div>
-              </div>
+              </article>
 
             </div>
           </div>
-          <button id="next-testimonial" class="arrow arrow-next d-none d-md-block position-absolute top-50 rounded-circle start-0" type="button" aria-label="التوصية التالية"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
-          <button id="prev-testimonial" class="arrow arrow-prev d-none d-md-block position-absolute top-50 rounded-circle end-0" type="button" aria-label="التوصية السابقة"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+
+          <button id="prev-testimonial" class="arrow arrow-prev" type="button" aria-label="التوصية السابقة"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+          <button id="next-testimonial" class="arrow arrow-next" type="button" aria-label="التوصية التالية"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
         </div>
-        <div id="carousel-dots" class="d-flex justify-content-center"></div>
+        <div id="carousel-dots" class="carousel-dots"></div>
 
         <div class="box text-center p-5 cta-box mx-auto">
           <h3 class="fw-bold">جاهز تبدأ مشروعك؟</h3>
