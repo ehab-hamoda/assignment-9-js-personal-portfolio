@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark" data-bs-theme="dark">
+
+<head>
+    <!-- Meta -->
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="إيهاب حمودة، Front-End Developer من طنطا. ببني مواقع متجاوبة بـ HTML و CSS و Bootstrap و JavaScript."/>
+    <meta name="keywords" content="مطور واجهات أمامية, Front-End, HTML, CSS, Bootstrap, JavaScript, طنطا"/>
+    <meta name="author" content="إيهاب حمودة"/>
+    <meta name="theme-color" content="#6366f1"/>
+
+    <!-- Open Graph & Twitter -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:locale" content="ar_EG"/>
+    <meta property="og:url" content="https://ehabhamoda.dev/"/>
+    <meta property="og:title" content="إيهاب حمودة | مطور واجهات أمامية"/>
+    <meta property="og:description" content="إيهاب حمودة، Front-End Developer من طنطا. ببني مواقع متجاوبة بـ HTML و CSS و Bootstrap و JavaScript."/>
+    <meta property="og:image" content="https://ehabhamoda.dev/og-image.png"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+
+    <title>إيهاب حمودة | مطور واجهات أمامية</title>
+
+    <!-- Fonts and icons -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/all.min.css">
+
+    <!-- Bootstrap, then custom style -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="visually-hidden-focusable" href="#main-content">تخطي إلى المحتوى الرئيسي</a>
+
+  <!-- start Navbar -->
+  <nav id="header" class="navbar navbar-expand-lg fixed-top border-bottom">
+    <div class="container">
+      <div class="logo">
+        <span class="icon-box icon-sm d-inline-flex align-items-center justify-content-center"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+        <span class="gradient-text logo-name">إيهاب حمودة</span>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav" aria-label="القائمة">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="main-nav">
+        <ul class="navbar-nav nav-links align-items-lg-center p-0">
+          <li class="nav-item"><a class="nav-link" href="#hero-section">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">عني</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">الأعمال</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">الخبرة</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">التوصيات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">تواصل</a></li>
+        </ul>
+        <button id="theme-toggle-button" class="theme-toggle d-flex align-items-center p-1 border-0 rounded-pill" type="button" aria-label="تبديل الوضع الداكن" aria-pressed="true">
+          <i class="fa-solid fa-sun" aria-hidden="true"></i>
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <!-- end Navbar -->
+
+  <main id="main-content">
+    <!-- start Hero -->
+    <section id="hero-section" class="d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6 order-2 order-lg-1 hero-text">
+            <span class="badge rounded-pill status-badge">متاح للتدريب والشغل الحر</span>
+            <p class="text-body-secondary hero-hello">مرحباً، أنا 👋</p>
+            <h1 class="display-2 gradient-text hero-gradient hero-name">إيهاب حمودة</h1>
+            <span class="chip rounded-pill hero-job">
+              <i class="fa-solid fa-code rounded-circle text-center text-white" aria-hidden="true"></i>
+              Front-End Developer
+            </span>
+            <p class="lead text-body-secondary">بحوّل التصميم لـ <span class="text-primary-theme fw-semibold">مواقع سريعة ومتجاوبة</span> شكلها مظبوط على الموبايل قبل اللابتوب، بـ HTML و CSS و Bootstrap و JavaScript.</p>
+            <div class="d-flex flex-wrap gap-3 hero-buttons">
+              <a href="#portfolio" class="btn btn-theme btn-lg border-0">
+                استكشف أعمالي
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+              </a>
+              <a href="#contact" class="btn btn-outline-theme btn-lg">
+                تواصل معي
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              </a>
+            </div>
+            <div class="d-flex flex-wrap gap-2 hero-techs">
+              <span class="chip tech-html"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML5</span>
+              <span class="chip tech-css"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS3</span>
+              <span class="chip tech-bootstrap"><i class="fa-brands fa-bootstrap" aria-hidden="true"></i> Bootstrap</span>
+              <span class="chip tech-js"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</span>
+            </div>
+          </div>
+
+          <div class="col-lg-6 order-1 order-lg-2 hero-image">
+            <div class="hero-photo position-relative d-inline-block">
+              <img class="rounded-circle object-fit-cover d-block position-relative" src="images/hero-section.jpg" alt="إيهاب حمودة - مطور واجهات أمامية">
+              <div class="float-badge float-1 position-absolute"><i class="fa-brands fa-js" aria-hidden="true"></i></div>
+              <div class="float-badge float-2 position-absolute"><i class="fa-brands fa-bootstrap" aria-hidden="true"></i></div>
+              <div class="float-badge float-3 position-absolute"><i class="fa-brands fa-git-alt" aria-hidden="true"></i></div>
+              <div class="float-badge float-4 position-absolute"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center scroll-down">
+          <a href="#about" class="footer-link d-inline-flex flex-column align-items-center gap-2 text-decoration-none">
+            اكتشف المزيد
+            <i class="fa-solid fa-chevron-down d-block" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- end Hero -->
+
+    <!-- start About -->
+    <section id="about" class="section bg-body-tertiary">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="d-block fs-5 text-primary-theme">من أنا</span>
+          <h2 class="display-5 fw-bold">عن <span class="gradient-text">إيهاب حمودة</span></h2>
+          <div class="title-line mx-auto"></div>
+        </div>
+        <div class="row gy-5 gx-lg-5">
+          <div class="col-lg-6">
+            <h3 class="fw-bold mb-3">من دراسة نظم المعلومات <span class="text-primary-theme">لبناء الويب</span></h3>
+            <p class="lead text-body-secondary">أنا طالب نظم معلومات الأعمال (BIS) في جامعة طنطا، وبدرس دبلومة Front-End Development في Route. بتعلم بإني أبني: كل مرحلة بتخلص بمشروع شغال ومرفوع على GitHub.</p>
+            <p class="lead text-body-secondary">اللي يهمني إن الصفحة تكون واضحة وسهلة الاستخدام، والكود مترتب ينفع حد تاني يقراه ويكمل عليه.</p>
+            <div class="d-flex flex-wrap gap-2 my-4 about-chips">
+              <span class="chip rounded-pill"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> BIS - جامعة طنطا</span>
+              <span class="chip rounded-pill"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> 7 مشاريع عملية</span>
+              <span class="chip rounded-pill"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> طنطا، مصر</span>
+            </div>
+            <div class="box about-services-box p-4">
+              <h4 class="h5 fw-bold d-flex align-items-center gap-2 mb-3">
+                <span>ما أقدمه</span>
+                <i class="fa-solid fa-rocket text-primary-theme" aria-hidden="true"></i>
+              </h4>
+              <ul class="services mb-0">
+                <li class="mb-2">بناء Landing Pages ومواقع متعددة الأقسام</li>
+                <li class="mb-2">تحويل التصميمات لكود HTML و CSS دقيق</li>
+                <li class="mb-2">إضافة التفاعل بـ JavaScript (فلترة، سلايدر، Dark Mode)</li>
+                <li class="mb-2">تظبيط المواقع على كل مقاسات الشاشات</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="terminal mb-4 overflow-hidden">
+              <div class="terminal-head d-flex align-items-center justify-content-between" dir="ltr">
+                <span class="terminal-title fw-semibold">ehabhamoda.js</span>
+                <span class="terminal-dots d-inline-flex align-items-center gap-2">
+                  <span class="dot dot-green d-inline-block rounded-circle"></span>
+                  <span class="dot dot-yellow d-inline-block rounded-circle"></span>
+                  <span class="dot dot-red d-inline-block rounded-circle"></span>
+                </span>
+              </div>
+              <div class="terminal-body p-4 text-start" dir="ltr">
+                <p class="c-gray mb-0">// <span class="ar-text">من أنا باختصار</span></p>
+                <p class="mt-3 mb-0"><span class="c-purple">const</span> <span class="c-blue">ehabhamoda</span> = {</p>
+                <p class="ms-4 mb-0"><span class="c-green">name</span>: <span class="c-yellow ar-text">"إيهاب حمودة"</span>,</p>
+                <p class="ms-4 mb-0"><span class="c-green">title</span>: <span class="c-yellow">"Front-End Developer"</span>,</p>
+                <p class="ms-4 mb-0"><span class="c-green">education</span>: <span class="c-yellow">"BIS, Tanta University"</span>,</p>
+                <p class="ms-4 mb-0"><span class="c-green">location</span>: <span class="c-yellow">"Tanta, Egypt"</span>,</p>
+                <p class="ms-4 mb-0"><span class="c-green">skills</span>: [<span class="c-yellow">"HTML"</span>, <span class="c-yellow">"CSS"</span>, <span class="c-yellow">"Bootstrap"</span>, <span class="c-yellow">"JavaScript"</span>],</p>
+                <p class="ms-4 mb-0"><span class="c-green">passion</span>: <span class="c-yellow">"Clean & responsive UIs"</span>,</p>
+                <p class="ms-4 mb-0"><span class="c-green">hireable</span>: <span class="c-blue">true</span></p>
+                <p class="mb-0">};</p>
+                <p class="mt-3 mb-0"><span class="c-purple">export default</span> <span class="c-blue">ehabhamoda</span>;</p>
+              </div>
+            </div>
+            <div class="d-flex justify-content-end gap-3">
+              <a href="https://github.com/ehab-hamoda" target="_blank" rel="noopener noreferrer" class="social d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="GitHub"><i class="fa-brands fa-github fs-5" aria-hidden="true"></i></a>
+              <a href="https://www.figma.com/@ehabhamoda" target="_blank" rel="noopener noreferrer" class="social d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="Figma"><i class="fa-brands fa-figma fs-5" aria-hidden="true"></i></a>
+              <a href="#" class="social d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="LinkedIn"><i class="fa-brands fa-linkedin fs-5" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end About -->
+
+    <!-- start Skills -->
+    <section id="skills-section" class="section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="d-block fs-5 text-secondary-theme">ما أتقنه</span>
+          <h2 id="skills-title" class="display-5 fw-bold">المهارات و <span class="gradient-text hero-gradient">التقنيات</span></h2>
+          <div class="title-line mx-auto"></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="box lift h-100 p-4 skill-card skill-html">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="h4 fw-bold mb-0">HTML5</h3>
+                <i class="fa-brands fa-html5 fs-1 text-primary-theme" aria-hidden="true"></i>
+              </div>
+              <div class="progress mb-3" role="progressbar" aria-label="مستوى المهارة في HTML5" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar gradient-bg" style="width: 90%"></div>
+              </div>
+              <p class="text-body-secondary mb-0">هيكلة صفحات Semantic وفورمز سهلة الوصول</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="box lift h-100 p-4 skill-card skill-css">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="h4 fw-bold mb-0">CSS3</h3>
+                <i class="fa-brands fa-css3-alt fs-1 text-secondary-theme" aria-hidden="true"></i>
+              </div>
+              <div class="progress mb-3" role="progressbar" aria-label="مستوى المهارة في CSS3" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar gradient-bg" style="width: 85%"></div>
+              </div>
+              <p class="text-body-secondary mb-0">Flexbox و Grid وأنيميشن و CSS Variables</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="box lift h-100 p-4 skill-card skill-bootstrap">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="h4 fw-bold mb-0">Bootstrap 5</h3>
+                <i class="fa-brands fa-bootstrap fs-1 text-accent-theme" aria-hidden="true"></i>
+              </div>
+              <div class="progress mb-3" role="progressbar" aria-label="مستوى المهارة في Bootstrap 5" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar gradient-bg" style="width: 85%"></div>
+              </div>
+              <p class="text-body-secondary mb-0">بناء واجهات متجاوبة بسرعة وتخصيص المكونات</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="box lift h-100 p-4 skill-card skill-js">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="h4 fw-bold mb-0">JavaScript</h3>
+                <i class="fa-brands fa-js fs-1 text-primary-theme" aria-hidden="true"></i>
+              </div>
+              <div class="progress mb-3" role="progressbar" aria-label="مستوى المهارة في JavaScript" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar gradient-bg" style="width: 70%"></div>
+              </div>
+              <p class="text-body-secondary mb-0">DOM و Events و localStorage والتعامل مع APIs</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="box lift h-100 p-4 skill-card skill-responsive">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="h4 fw-bold mb-0">Responsive Design</h3>
+                <i class="fa-solid fa-mobile-screen fs-1 text-secondary-theme" aria-hidden="true"></i>
+              </div>
+              <div class="progress mb-3" role="progressbar" aria-label="مستوى المهارة في Responsive Design" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar gradient-bg" style="width: 85%"></div>
+              </div>
+              <p class="text-body-secondary mb-0">تصميم Mobile First يشتغل على كل الشاشات</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="box lift h-100 p-4 skill-card skill-git">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="h4 fw-bold mb-0">Git &amp; GitHub</h3>
+                <i class="fa-brands fa-git-alt fs-1 text-accent-theme" aria-hidden="true"></i>
+              </div>
+              <div class="progress mb-3" role="progressbar" aria-label="مستوى المهارة في Git &amp; GitHub" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar gradient-bg" style="width: 70%"></div>
+              </div>
+              <p class="text-body-secondary mb-0">إدارة النسخ ورفع المشاريع على GitHub Pages</p>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 mt-4">
+          <div class="col-6 col-md-3"><div class="box text-center p-4"><i class="fa-solid fa-code display-5 mb-2 c-blue" style="font-weight: 900" aria-hidden="true"></i><p class="mb-0">VS Code</p></div></div>
+          <div class="col-6 col-md-3"><div class="box text-center p-4"><i class="fa-brands fa-font-awesome display-5 mb-2 c-yellow" aria-hidden="true"></i><p class="mb-0">Font Awesome</p></div></div>
+          <div class="col-6 col-md-3"><div class="box text-center p-4"><i class="fa-brands fa-chrome display-5 mb-2 c-orange" aria-hidden="true"></i><p class="mb-0">Chrome DevTools</p></div></div>
+          <div class="col-6 col-md-3"><div class="box text-center p-4"><i class="fa-brands fa-github display-5 mb-2 c-red" aria-hidden="true"></i><p class="mb-0">GitHub</p></div></div>
+        </div>
+      </div>
+    </section>
+    <!-- end Skills -->
+
+    <!-- start Portfolio -->
+    <section id="portfolio" class="section bg-body-tertiary">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="d-block fs-5 text-primary-theme">أعمالي</span>
+          <h2 id="portfolio-title" class="display-5 fw-bold">معرض <span class="gradient-text hero-gradient">المشاريع</span></h2>
+          <div class="title-line mx-auto"></div>
+        </div>
+        <div id="portfolio-filters" class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+          <button type="button" class="btn filter-btn portfolio-filter active" data-filter="all" aria-pressed="true">الكل</button>
+          <button type="button" class="btn filter-btn portfolio-filter" data-filter="web" aria-pressed="false">مواقع الويب</button>
+          <button type="button" class="btn filter-btn portfolio-filter" data-filter="app" aria-pressed="false">التطبيقات</button>
+          <button type="button" class="btn filter-btn portfolio-filter" data-filter="design" aria-pressed="false">التصميم</button>
+        </div>
+        <div id="portfolio-grid" class="row g-4">
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="app">
+            <article class="box project h-100 overflow-hidden">
+              <div class="project-img overflow-hidden"><img class="w-100 h-100 object-fit-cover" src="images/portfolio/mudabbir.jpg" alt="لوحة متابعة مالية شخصية مدبر" loading="lazy"></div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="tag tag-theme fw-bold">تطبيق</span>
+                  <div class="d-flex gap-2">
+                    <a href="https://ehab-hamoda.github.io/assignment-4-mudabbir/" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="معاينة المشروع"><i class="fa-solid fa-eye" aria-hidden="true"></i></a>
+                    <a href="https://github.com/ehab-hamoda/assignment-4-mudabbir" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="كود المشروع على GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+                <h3 class="h4 fw-bold">مدبر - لوحة مالية شخصية</h3>
+                <p class="text-body-secondary">لوحة عربية (RTL) بتجمع البطاقات والمصاريف في مكان واحد عشان تتابع فلوسك بسهولة.</p>
+                <div class="d-flex flex-wrap gap-2"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="app">
+            <article class="box project h-100 overflow-hidden">
+              <div class="project-img overflow-hidden"><img class="w-100 h-100 object-fit-cover" src="images/portfolio/contacthub.jpg" alt="تطبيق إدارة جهات الاتصال ContactHub" loading="lazy"></div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="tag tag-theme fw-bold">تطبيق</span>
+                  <div class="d-flex gap-2">
+                    <a href="https://ehab-hamoda.github.io/assignment-8-contacthub/" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="معاينة المشروع"><i class="fa-solid fa-eye" aria-hidden="true"></i></a>
+                    <a href="https://github.com/ehab-hamoda/assignment-8-contacthub" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="كود المشروع على GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+                <h3 class="h4 fw-bold">ContactHub - إدارة جهات الاتصال</h3>
+                <p class="text-body-secondary">ضيف جهات اتصالك ودوّر فيها وصنّفها، مع مفضلة وأرقام طوارئ، والبيانات بتفضل محفوظة في المتصفح.</p>
+                <div class="d-flex flex-wrap gap-2"><span class="tag">JavaScript</span><span class="tag">Bootstrap</span><span class="tag">localStorage</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="app">
+            <article class="box project h-100 overflow-hidden">
+              <div class="project-img overflow-hidden"><img class="w-100 h-100 object-fit-cover" src="images/portfolio/dinner.jpg" alt="تطبيق اقتراح الوصفات What's for Dinner" loading="lazy"></div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="tag tag-theme fw-bold">تطبيق</span>
+                  <div class="d-flex gap-2">
+                    <a href="https://ehab-hamoda.github.io/assignment-7-what-s-for-dinner/" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="معاينة المشروع"><i class="fa-solid fa-eye" aria-hidden="true"></i></a>
+                    <a href="https://github.com/ehab-hamoda/assignment-7-what-s-for-dinner" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="كود المشروع على GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+                <h3 class="h4 fw-bold">What's for Dinner</h3>
+                <p class="text-body-secondary">محتار تطبخ إيه؟ بيقترح عليك وصفات بمكوناتها وخطواتها وقيمتها الغذائية.</p>
+                <div class="d-flex flex-wrap gap-2"><span class="tag">JavaScript</span><span class="tag">API</span><span class="tag">HTML/CSS</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="web">
+            <article class="box project h-100 overflow-hidden">
+              <div class="project-img overflow-hidden"><img class="w-100 h-100 object-fit-cover" src="images/portfolio/games-arena.jpg" alt="واجهة Games Arena" loading="lazy"></div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="tag tag-theme fw-bold">موقع ويب</span>
+                  <div class="d-flex gap-2">
+                    <a href="https://ehab-hamoda.github.io/assignment-5-games-arena/" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="معاينة المشروع"><i class="fa-solid fa-eye" aria-hidden="true"></i></a>
+                    <a href="https://github.com/ehab-hamoda/assignment-5-games-arena" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="كود المشروع على GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+                <h3 class="h4 fw-bold">Games Arena</h3>
+                <p class="text-body-secondary">واجهة متجاوبة لمنصة ألعاب وبطولات إلكترونية بتفاعلات JavaScript.</p>
+                <div class="d-flex flex-wrap gap-2"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="web">
+            <article class="box project h-100 overflow-hidden">
+              <div class="project-img overflow-hidden"><img class="w-100 h-100 object-fit-cover" src="images/portfolio/elite-homes.jpg" alt="موقع عقارات Elite Homes" loading="lazy"></div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="tag tag-theme fw-bold">موقع ويب</span>
+                  <div class="d-flex gap-2">
+                    <a href="https://ehab-hamoda.github.io/elite-homes-bootstrap-exam-1/" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="معاينة المشروع"><i class="fa-solid fa-eye" aria-hidden="true"></i></a>
+                    <a href="https://github.com/ehab-hamoda/elite-homes-bootstrap-exam-1" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="كود المشروع على GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+                <h3 class="h4 fw-bold">Elite Homes</h3>
+                <p class="text-body-secondary">موقع عقارات متجاوب بـ Bootstrap فيه نموذج بحث بأكتر من معيار.</p>
+                <div class="d-flex flex-wrap gap-2"><span class="tag">Bootstrap</span><span class="tag">HTML5</span><span class="tag">CSS3</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="web">
+            <article class="box project h-100 overflow-hidden">
+              <div class="project-img overflow-hidden"><img class="w-100 h-100 object-fit-cover" src="images/portfolio/ultimate-drone.jpg" alt="صفحة منتج DJI Mavic 4 Pro - Ultimate Drone" loading="lazy"></div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="tag tag-theme fw-bold">موقع ويب</span>
+                  <div class="d-flex gap-2">
+                    <a href="https://ehab-hamoda.github.io/assignment-2-ultimate-drone/" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="معاينة المشروع"><i class="fa-solid fa-eye" aria-hidden="true"></i></a>
+                    <a href="https://github.com/ehab-hamoda/assignment-2-ultimate-drone" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="كود المشروع على GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+                <h3 class="h4 fw-bold">Ultimate Drone</h3>
+                <p class="text-body-secondary">صفحة منتج لطيارة DJI Mavic 4 Pro بتعرض المواصفات والأسعار وسلة الشراء.</p>
+                <div class="d-flex flex-wrap gap-2"><span class="tag">HTML5</span><span class="tag">CSS3</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="design">
+            <article class="box project h-100 overflow-hidden">
+              <div class="project-img overflow-hidden"><img class="w-100 h-100 object-fit-cover" src="images/portfolio/portfolio-v1.jpg" alt="نسخة أولى من البورتفوليو الشخصي لإيهاب حمودة" loading="lazy"></div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="tag tag-theme fw-bold">تصميم</span>
+                  <div class="d-flex gap-2">
+                    <a href="https://ehab-hamoda.github.io/assignment-1-personal-portfolio/" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="معاينة المشروع"><i class="fa-solid fa-eye" aria-hidden="true"></i></a>
+                    <a href="https://github.com/ehab-hamoda/assignment-1-personal-portfolio" target="_blank" rel="noopener noreferrer" class="social social-sm d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="كود المشروع على GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+                <h3 class="h4 fw-bold">Personal Portfolio (v1)</h3>
+                <p class="text-body-secondary">أول بورتفوليو عملته: صفحة بسيطة ونظيفة للتعريف والمهارات والتواصل.</p>
+                <div class="d-flex flex-wrap gap-2"><span class="tag">HTML5</span><span class="tag">CSS3</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end Portfolio -->
+
+    <!-- start Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="d-block fs-5 text-secondary-theme">مسيرتي المهنية</span>
+          <h2 id="experience-title" class="display-5 fw-bold">الخبرة <span class="gradient-text hero-gradient">العملية</span></h2>
+          <div class="title-line mx-auto"></div>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item" id="experience-1">
+            <div class="box exp-card">
+              <div class="d-flex justify-content-between align-items-center mb-3"><span class="exp-year fw-bold">2026 - الآن</span><i class="fa-solid fa-briefcase fs-1 text-primary-theme" aria-hidden="true"></i></div>
+              <h3 class="h4 fw-bold">متدرب Front-End Developer</h3>
+              <p class="fs-5 text-secondary-theme">Route - الإسكندرية</p>
+              <p class="text-body-secondary">دبلومة Front-End Development حضوري. بتعلم بناء صفحات متجاوبة وإضافة التفاعل بـ JavaScript.</p>
+              <div class="d-flex flex-wrap gap-2"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span></div>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="experience-2">
+            <div class="box exp-card">
+              <div class="d-flex justify-content-between align-items-center mb-3"><span class="exp-year fw-bold">2026</span><i class="fa-solid fa-laptop-code fs-1 text-primary-theme" aria-hidden="true"></i></div>
+              <h3 class="h4 fw-bold">مشاريع عملية</h3>
+              <p class="fs-5 text-secondary-theme">تاسكات ومشاريع الدبلومة</p>
+              <p class="text-body-secondary">بنيت تطبيق جهات اتصال ContactHub وتطبيق وصفات What's For Dinner وواجهة Games Arena ولوحة مدبّر المالية.</p>
+              <div class="d-flex flex-wrap gap-2"><span class="tag">JavaScript</span><span class="tag">LocalStorage</span><span class="tag">Bootstrap</span><span class="tag">CSS Grid</span></div>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="experience-3">
+            <div class="box exp-card">
+              <div class="d-flex justify-content-between align-items-center mb-3"><span class="exp-year fw-bold">2023 - 2027</span><i class="fa-solid fa-graduation-cap fs-1 text-primary-theme" aria-hidden="true"></i></div>
+              <h3 class="h4 fw-bold">طالب نظم معلومات الأعمال</h3>
+              <p class="fs-5 text-secondary-theme">جامعة طنطا</p>
+              <p class="text-body-secondary">بدرس بكالوريوس Business Information Systems، وبجمع بين فهم البيزنس والتكنولوجيا.</p>
+              <div class="d-flex flex-wrap gap-2"><span class="tag">BIS</span><span class="tag">Business</span><span class="tag">IT</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end Experience -->
+
+    <!-- start Testimonials -->
+    <section id="testimonials" class="section bg-body-tertiary">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="d-block fs-5 text-accent-theme">آراء العملاء</span>
+          <h2 id="testimonials-title" class="display-5 fw-bold">ماذا يقول <span class="gradient-text hero-gradient">العملاء</span></h2>
+          <div class="title-line mx-auto"></div>
+        </div>
+        <div class="slider px-md-5">
+          <div class="overflow-hidden">
+            <div id="testimonials-carousel" class="d-flex">
+
+              <!-- Card 1 -->
+              <div class="col-12 col-sm-6 col-lg-4 flex-shrink-0 testimonial-card">
+                <div class="box h-100">
+                  <div class="testimonial-user d-flex align-items-center gap-3 mb-4">
+                    <img class="avatar rounded-circle object-fit-cover" src="images/avatar/avatar-1.jpg" alt="صورة أحمد السعيد">
+                    <div>
+                      <h4 class="h5 fw-bold mb-1">أحمد السعيد</h4>
+                      <p class="text-body-secondary mb-0">مدير شركة التقنية الحديثة</p>
+                    </div>
+                  </div>
+                  <div class="c-yellow mb-3 stars d-flex" role="img" aria-label="تقييم 5 من 5 نجوم">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="mb-3 testimonial-text">"شغل مرتب وسريع، الموقع طلع زي ما كنت متخيله بالظبط ومظبوط على الموبايل."</p>
+                  <span class="badge text-bg-secondary">رأي تجريبي</span>
+                </div>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="col-12 col-sm-6 col-lg-4 flex-shrink-0 testimonial-card">
+                <div class="box h-100">
+                  <div class="testimonial-user d-flex align-items-center gap-3 mb-4">
+                    <img class="avatar rounded-circle object-fit-cover" src="images/avatar/avatar-2.jpg" alt="صورة سيف أسامة">
+                    <div>
+                      <h4 class="h5 fw-bold mb-1">سيف أسامة</h4>
+                      <p class="text-body-secondary mb-0">ميديا باير</p>
+                    </div>
+                  </div>
+                  <div class="c-yellow mb-3 stars d-flex" role="img" aria-label="تقييم 5 من 5 نجوم">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="mb-3 testimonial-text">"التصميم شكله حلو والصفحة خفيفة، وكان بيرد على كل التعديلات من غير ما يزهق."</p>
+                  <span class="badge text-bg-secondary">رأي تجريبي</span>
+                </div>
+              </div>
+
+              <!-- Card 3 -->
+              <div class="col-12 col-sm-6 col-lg-4 flex-shrink-0 testimonial-card">
+                <div class="box h-100">
+                  <div class="testimonial-user d-flex align-items-center gap-3 mb-4">
+                    <img class="avatar rounded-circle object-fit-cover" src="images/avatar/avatar-3.jpg" alt="صورة خالد صلاح">
+                    <div>
+                      <h4 class="h5 fw-bold mb-1">خالد صلاح</h4>
+                      <p class="text-body-secondary mb-0">مدير تطوير الأعمال</p>
+                    </div>
+                  </div>
+                  <div class="c-yellow mb-3 stars d-flex" role="img" aria-label="تقييم 5 من 5 نجوم">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="mb-3 testimonial-text">"فهم المطلوب من أول مرة، وقسّم الشغل لمراحل فكنت متابع كل خطوة."</p>
+                  <span class="badge text-bg-secondary">رأي تجريبي</span>
+                </div>
+              </div>
+
+              <!-- Card 4 -->
+              <div class="col-12 col-sm-6 col-lg-4 flex-shrink-0 testimonial-card">
+                <div class="box h-100">
+                  <div class="testimonial-user d-flex align-items-center gap-3 mb-4">
+                    <img class="avatar rounded-circle object-fit-cover" src="images/avatar/avatar-4.jpg" alt="صورة أحمد الرفاعي">
+                    <div>
+                      <h4 class="h5 fw-bold mb-1">أحمد الرفاعي</h4>
+                      <p class="text-body-secondary mb-0">جرافيك ديزاينر</p>
+                    </div>
+                  </div>
+                  <div class="c-yellow mb-3 stars d-flex" role="img" aria-label="تقييم 5 من 5 نجوم">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="mb-3 testimonial-text">"اهتم بالتفاصيل الصغيرة، الألوان والمسافات طلعت مظبوطة جداً."</p>
+                  <span class="badge text-bg-secondary">رأي تجريبي</span>
+                </div>
+              </div>
+
+              <!-- Card 5 -->
+              <div class="col-12 col-sm-6 col-lg-4 flex-shrink-0 testimonial-card">
+                <div class="box h-100">
+                  <div class="testimonial-user d-flex align-items-center gap-3 mb-4">
+                    <img class="avatar rounded-circle object-fit-cover" src="images/avatar/avatar-5.jpg" alt="صورة عمر عادل">
+                    <div>
+                      <h4 class="h5 fw-bold mb-1">عمر عادل</h4>
+                      <p class="text-body-secondary mb-0">مؤسس شركة ناشئة</p>
+                    </div>
+                  </div>
+                  <div class="c-yellow mb-3 stars d-flex" role="img" aria-label="تقييم 5 من 5 نجوم">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="mb-3 testimonial-text">"التزم بالميعاد وسلّم موقع واضح وسهل الاستخدام، تجربة كويسة."</p>
+                  <span class="badge text-bg-secondary">رأي تجريبي</span>
+                </div>
+              </div>
+
+              <!-- Card 6 -->
+              <div class="col-12 col-sm-6 col-lg-4 flex-shrink-0 testimonial-card">
+                <div class="box h-100">
+                  <div class="testimonial-user d-flex align-items-center gap-3 mb-4">
+                    <img class="avatar rounded-circle object-fit-cover" src="images/avatar/avatar-6.jpg" alt="صورة كريم ياسر">
+                    <div>
+                      <h4 class="h5 fw-bold mb-1">كريم ياسر</h4>
+                      <p class="text-body-secondary mb-0">دكتور صيدلي</p>
+                    </div>
+                  </div>
+                  <div class="c-yellow mb-3 stars d-flex" role="img" aria-label="تقييم 5 من 5 نجوم">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="mb-3 testimonial-text">"الكود مترتب والموقع شغال على كل الشاشات، هتعامل معاه تاني."</p>
+                  <span class="badge text-bg-secondary">رأي تجريبي</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          <button id="next-testimonial" class="arrow arrow-next d-none d-md-block position-absolute top-50 rounded-circle start-0" type="button" aria-label="التوصية التالية"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+          <button id="prev-testimonial" class="arrow arrow-prev d-none d-md-block position-absolute top-50 rounded-circle end-0" type="button" aria-label="التوصية السابقة"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+        </div>
+        <div id="carousel-dots" class="d-flex justify-content-center"></div>
+
+        <div class="box text-center p-5 cta-box mx-auto">
+          <h3 class="fw-bold">جاهز تبدأ مشروعك؟</h3>
+          <p class="fs-5">يلا نشتغل سوا عشان نحول أفكارك لمواقع مبهر</p>
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="#contact" class="btn btn-theme btn-lg border-0 d-inline-flex align-items-center justify-content-center fw-bold">تواصل معي الآن</a>
+            <a href="#portfolio" class="btn btn-outline-theme btn-lg d-inline-flex align-items-center justify-content-center fw-bold">شاهد المزيد من الأعمال</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end Testimonials -->
+
+    <!-- start Statistics -->
+    <section id="statistics-section" class="section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-6 col-md-3 text-center"><div class="icon-box icon-lg mb-3 d-inline-flex align-items-center justify-content-center"><i class="fa-solid fa-project-diagram fs-1" aria-hidden="true"></i></div><div class="display-5 fw-bold gradient-text hero-gradient">7</div><p class="fs-5 text-body-secondary">مشاريع عملية</p></div>
+          <div class="col-6 col-md-3 text-center"><div class="icon-box icon-lg mb-3 d-inline-flex align-items-center justify-content-center"><i class="fa-solid fa-layer-group fs-1" aria-hidden="true"></i></div><div class="display-5 fw-bold gradient-text hero-gradient">5</div><p class="fs-5 text-body-secondary">تقنيات بشتغل بيها</p></div>
+          <div class="col-6 col-md-3 text-center"><div class="icon-box icon-lg mb-3 d-inline-flex align-items-center justify-content-center"><i class="fa-solid fa-graduation-cap fs-1" aria-hidden="true"></i></div><div class="display-5 fw-bold gradient-text hero-gradient">2026</div><p class="fs-5 text-body-secondary">بداية دبلومة Route</p></div>
+          <div class="col-6 col-md-3 text-center"><div class="icon-box icon-lg mb-3 d-inline-flex align-items-center justify-content-center"><i class="fa-solid fa-flag-checkered fs-1" aria-hidden="true"></i></div><div class="display-5 fw-bold gradient-text hero-gradient">2027</div><p class="fs-5 text-body-secondary">تخرج BIS</p></div>
+        </div>
+      </div>
+    </section>
+    <!-- end Statistics -->
+
+    <!-- start Contact -->
+    <section id="contact" class="section bg-body-tertiary">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="d-block fs-5 text-primary-theme">تواصل معي</span>
+          <h2 id="contact-title" class="display-5 fw-bold">يلا نبدأ <span class="gradient-text hero-gradient">مشروعك</span></h2>
+          <div class="title-line mx-auto"></div>
+        </div>
+        <p class="text-center fs-5 text-body-secondary mb-5">عندك فكرة موقع أو فرصة تدريب؟ ابعتلي وهرد عليك</p>
+        <div class="row gy-5 gx-lg-5">
+          <div class="col-lg-6">
+            <a href="mailto:ehabhaamoda@gmail.com" class="box lift d-flex align-items-center gap-3 p-4 mb-3 text-decoration-none text-body">
+              <div class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center"><i class="fa-solid fa-envelope fs-3" aria-hidden="true"></i></div>
+              <div><h3 class="h6 text-body-secondary">البريد الإلكتروني</h3><p class="fs-5 fw-bold mb-1" dir="ltr">ehabhaamoda@gmail.com</p><small class="text-body-secondary">أسرع طريقة للتواصل</small></div>
+            </a>
+            <a href="tel:+201120465241" class="box lift d-flex align-items-center gap-3 p-4 mb-3 text-decoration-none text-body">
+              <div class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center"><i class="fa-solid fa-phone fs-3" aria-hidden="true"></i></div>
+              <div><h3 class="h6 text-body-secondary">رقم الهاتف</h3><p class="fs-5 fw-bold mb-1" dir="ltr">+20 11 2046 5241</p><small class="text-body-secondary">مكالمة أو واتساب</small></div>
+            </a>
+            <div class="box lift d-flex align-items-center gap-3 p-4 mb-3 text-decoration-none text-body">
+              <div class="icon-box flex-shrink-0 d-inline-flex align-items-center justify-content-center"><i class="fa-solid fa-location-dot fs-3" aria-hidden="true"></i></div>
+              <div><h3 class="h6 text-body-secondary">الموقع</h3><p class="fs-5 fw-bold mb-1">طنطا، مصر</p><small class="text-body-secondary">متاح للعمل عن بعد</small></div>
+            </div>
+            <div class="box text-center follow-box">
+              <h3 class="h4 fw-bold">تابعني على</h3>
+              <div class="follow-links d-flex justify-content-center gap-2 gap-sm-3">
+                <a href="https://github.com/ehab-hamoda" target="_blank" rel="noopener noreferrer" class="social d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="https://www.figma.com/@ehabhamoda" target="_blank" rel="noopener noreferrer" class="social d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="Figma"><i class="fa-brands fa-figma" aria-hidden="true"></i></a>
+                <a href="#" class="social d-inline-flex align-items-center justify-content-center text-decoration-none" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <form class="box contact-form" aria-label="نموذج التواصل">
+              <div class="mb-4"><label class="form-label mb-2 fw-bold" for="full-name">الاسم الكامل</label><input class="form-control form-control-lg" type="text" id="full-name" name="full-name" autocomplete="name" placeholder="أدخل اسمك الكامل" required></div>
+              <div class="mb-4"><label class="form-label mb-2 fw-bold" for="email">البريد الإلكتروني</label><input class="form-control form-control-lg" type="email" id="email" name="email" autocomplete="email" placeholder="example@email.com" required></div>
+              <div class="mb-4"><label class="form-label mb-2 fw-bold" for="phone">رقم الهاتف</label><input class="form-control form-control-lg" type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+20 10 XXXX XXXX"></div>
+              <div class="mb-4">
+                <label class="form-label mb-2 fw-bold" for="project-type-button">نوع المشروع</label>
+                <div class="dropdown custom-select">
+                  <button id="project-type-button" class="select-button d-flex align-items-center justify-content-between w-100" type="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false"><span>اختر نوع المشروع</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+                  <ul class="dropdown-menu w-100">
+                    <li><button type="button" class="dropdown-item" data-value="موقع ويب">موقع ويب</button></li>
+                    <li><button type="button" class="dropdown-item" data-value="تطبيق ويب">تطبيق ويب</button></li>
+                    <li><button type="button" class="dropdown-item" data-value="Landing Page">Landing Page</button></li>
+                  </ul>
+                  <input type="hidden" id="project-type" name="project-type">
+                </div>
+              </div>
+              <div class="mb-4">
+                <label class="form-label mb-2 fw-bold" for="budget-button">الميزانية المتوقعة</label>
+                <div class="dropdown custom-select">
+                  <button id="budget-button" class="select-button d-flex align-items-center justify-content-between w-100" type="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false"><span>اختر الميزانية</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+                  <ul class="dropdown-menu w-100">
+                    <li><button type="button" class="dropdown-item" data-value="أقل من 2,000 جنيه">أقل من 2,000 جنيه</button></li>
+                    <li><button type="button" class="dropdown-item" data-value="2,000 - 5,000 جنيه">2,000 - 5,000 جنيه</button></li>
+                    <li><button type="button" class="dropdown-item" data-value="5,000 - 10,000 جنيه">5,000 - 10,000 جنيه</button></li>
+                    <li><button type="button" class="dropdown-item" data-value="أكثر من 10,000 جنيه">أكثر من 10,000 جنيه</button></li>
+                  </ul>
+                  <input type="hidden" id="budget" name="budget">
+                </div>
+              </div>
+              <div class="mb-4"><label class="form-label mb-2 fw-bold" for="project-details">تفاصيل المشروع</label><textarea class="form-control form-control-lg" id="project-details" name="project-details" rows="5" placeholder="احكيلي تفاصيل مشروعك..." required></textarea></div>
+              <button type="submit" class="btn btn-theme btn-lg w-100 border-0"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> ابعت الرسالة</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end Contact -->
+  </main>
+
+  <!-- start Footer -->
+  <footer id="footer" class="border-top">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="logo d-flex align-items-center">
+            <span class="icon-box icon-sm d-inline-flex align-items-center justify-content-center"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+            <span class="fs-4 fw-bold gradient-text logo-name">إيهاب حمودة</span>
+          </div>
+          <p class="text-body-secondary footer-about">Front-End Developer من طنطا. بهتم إن كل صفحة أعملها تكون سريعة وواضحة ومريحة على أي شاشة، وبتعلم حاجة جديدة مع كل مشروع.</p>
+          <a href="#" class="box cv-card d-flex align-items-center gap-3 p-3 text-decoration-none text-body">
+            <span class="icon-box icon-sm d-inline-flex align-items-center justify-content-center"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i></span>
+            <span><small class="d-block text-body-secondary">تعرف على خبراتي</small><strong>حمل السيرة الذاتية (CV)</strong></span>
+            <i class="fa-solid fa-arrow-left ms-auto me-auto" aria-hidden="true"></i>
+          </a>
+          <p class="working text-body-secondary mt-4 mb-0">أعمل حالياً على: <strong class="text-body">Portfolio بـ JavaScript</strong></p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h3 class="h5 fw-bold">روابط سريعة</h3>
+          <ul class="list-unstyled">
+            <li class="mb-3"><a class="footer-link text-decoration-none" href="#hero-section">الرئيسية</a></li>
+            <li class="mb-3"><a class="footer-link text-decoration-none" href="#about">عني</a></li>
+            <li class="mb-3"><a class="footer-link text-decoration-none" href="#portfolio">الأعمال</a></li>
+            <li class="mb-3"><a class="footer-link text-decoration-none" href="#experience">الخبرة</a></li>
+            <li class="mb-3"><a class="footer-link text-decoration-none" href="#testimonials">التوصيات</a></li>
+            <li class="mb-3"><a class="footer-link text-decoration-none" href="#contact">تواصل</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h3 class="h5 fw-bold">الخدمات</h3>
+          <ul class="list-unstyled">
+            <li class="mb-3"><a class="footer-link text-decoration-none" href="#contact">Landing Pages</a></li>
+            <li class="mb-3"><a class="footer-link text-decoration-none" href="#contact">مواقع متجاوبة</a></li>
+            <li class="mb-3"><a class="footer-link text-decoration-none" href="#contact">تحويل التصميم لكود</a></li>
+            <li class="mb-3"><a class="footer-link text-decoration-none" href="#contact">تفاعلات JavaScript</a></li>
+            <li class="mb-3"><a class="footer-link text-decoration-none" href="#contact">تظبيط الموبايل</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="border-top text-body-secondary copyright text-end mb-0">© 2026 إيهاب حمودة. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+  <!-- end Footer -->
+
+  <!-- Scroll to top & Settings -->
+  <button class="position-fixed rounded-circle border-0 text-white" id="scroll-to-top" type="button" aria-label="العودة للأعلى"><i class="fa-solid fa-rocket" aria-hidden="true"></i></button>
+  <button class="position-fixed top-50" id="settings-toggle" type="button" aria-label="تخصيص المظهر" aria-expanded="false" aria-controls="settings-sidebar"><i class="fa-solid fa-gear" aria-hidden="true"></i></button>
+
+  <aside id="settings-sidebar" class="bg-body border-start shadow position-fixed top-0 end-0 h-100 d-flex flex-column" aria-label="لوحة تخصيص المظهر" aria-hidden="true">
+    <div class="d-flex justify-content-between align-items-center p-4 border-bottom">
+      <h3 class="h5 fw-bold mb-0"><i class="fa-solid fa-sliders text-primary-theme" aria-hidden="true"></i> تخصيص المظهر</h3>
+      <button id="close-settings" type="button" class="btn-close" aria-label="إغلاق لوحة التخصيص"></button>
+    </div>
+    <div class="flex-grow-1 overflow-auto p-4">
+      <h4 class="h6 text-body-secondary mb-3">نوع الخط</h4>
+      <div class="d-grid gap-2" role="radiogroup">
+        <button type="button" class="font-option d-flex align-items-center justify-content-between px-3 text-end bg-transparent text-body" data-font="alexandria" role="radio" aria-checked="false"><span><strong class="d-block fs-5 font-alexandria">Alexandria</strong><small class="text-body-secondary">Alexandria</small></span><i class="fa-solid fa-check-circle check" aria-hidden="true"></i></button>
+        <button type="button" class="font-option active d-flex align-items-center justify-content-between px-3 text-end bg-transparent text-body" data-font="tajawal" role="radio" aria-checked="true"><span><strong class="d-block fs-5 font-tajawal">Tajawal</strong><small class="text-body-secondary">الخط الافتراضي</small></span><i class="fa-solid fa-check-circle check" aria-hidden="true"></i></button>
+        <button type="button" class="font-option d-flex align-items-center justify-content-between px-3 text-end bg-transparent text-body" data-font="cairo" role="radio" aria-checked="false"><span><strong class="d-block fs-5 font-cairo">Cairo</strong><small class="text-body-secondary">Cairo</small></span><i class="fa-solid fa-check-circle check" aria-hidden="true"></i></button>
+      </div>
+      <hr class="my-4">
+      <h4 class="h6 text-body-secondary mb-3">لون الثيم</h4>
+      <div id="theme-colors-grid" class="d-flex flex-wrap gap-3"></div>
+    </div>
+    <div class="p-4 border-top"><button id="reset-settings" type="button" class="btn btn-secondary w-100"><i class="fa-solid fa-rotate-right" aria-hidden="true"></i> إعادة الضبط</button></div>
+  </aside>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
